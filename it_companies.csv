@@ -1,0 +1,1 @@
+it = pd.read_csv("C:\Users\haasini\OneDrive\Desktop\dav2\data\it_companies.csv")

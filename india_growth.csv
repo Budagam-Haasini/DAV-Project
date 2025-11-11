@@ -1,0 +1,1 @@
+gdp = pd.read_csv("C:\Users\haasini\OneDrive\Desktop\dav2\data\india_growth.csv")
