@@ -1,1 +1,5 @@
-gdp = pd.read_csv("C:\Users\haasini\OneDrive\Desktop\dav2\data\india_growth.csv")
+Year,GDP (Trillion USD),GrowthRate (%),UnemploymentRate (%)
+2010,1.7,8.5,5.6
+2015,2.3,7.6,5.2
+2020,2.9,4.2,6.1
+2023,3.4,7,4.9
